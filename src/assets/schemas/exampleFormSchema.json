@@ -1,0 +1,60 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Form Data Schema",
+  "description": "Generic schema for extracting form data from PDF documents",
+  "type": "object",
+  "properties": {
+    "firstName": {
+      "type": "string",
+      "description": "First name",
+      "extractionHint": "first name"
+    },
+    "lastName": {
+      "type": "string",
+      "description": "Last name",
+      "extractionHint": "last name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address",
+      "extractionHint": "email",
+      "pattern": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number",
+      "extractionHint": "phone"
+    },
+    "address": {
+      "type": "string",
+      "description": "Street address",
+      "extractionHint": "address"
+    },
+    "city": {
+      "type": "string",
+      "description": "City",
+      "extractionHint": "city"
+    },
+    "zipCode": {
+      "type": "string",
+      "description": "ZIP or postal code",
+      "extractionHint": "zip"
+    },
+    "country": {
+      "type": "string",
+      "description": "Country",
+      "extractionHint": "country"
+    },
+    "dateOfBirth": {
+      "type": "string",
+      "description": "Date of birth",
+      "extractionHint": "birth"
+    },
+    "signature": {
+      "type": "string",
+      "description": "Signature",
+      "extractionHint": "signature"
+    }
+  },
+  "required": ["firstName", "lastName"]
+}

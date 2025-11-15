@@ -7,6 +7,7 @@ import ScenarioPlugin from './plugins/ScenarioPlugin.js';
 import CustomGeoJSONLoaderPlugin from './plugins/CustomGeoJSONLoaderPlugin.js';
 import ThemePlugin from './plugins/ThemePlugin.js';
 import MarkerPlugin from './plugins/MarkerPlugin';
+import PdfOcrPlugin from './plugins/pdfOcrPlugin.js';
 
 // All imported plugins above should then be listed below with their names, which will serve as the title in the plugins menu
 // Names of plugins should be unique as they will also serve as keys to the accordion element
@@ -18,6 +19,7 @@ const plugins = {
     "Marker": MarkerPlugin,
     "Scenario": ScenarioPlugin,
     "Theme": ThemePlugin,
+    "PDF OCR Processor": PdfOcrPlugin,
     "Alt Hist Editor Loader": AltHistEditorLoaderPlugin, 
     "Custom GeoJSON Loader": CustomGeoJSONLoaderPlugin,
 };

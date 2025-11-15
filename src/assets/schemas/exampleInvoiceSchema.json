@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Invoice Schema",
+  "description": "Schema for extracting invoice data from PDF documents",
+  "type": "object",
+  "properties": {
+    "invoiceNumber": {
+      "type": "string",
+      "description": "Invoice number",
+      "extractionHint": "invoice number"
+    },
+    "invoiceDate": {
+      "type": "string",
+      "description": "Invoice date",
+      "extractionHint": "date"
+    },
+    "dueDate": {
+      "type": "string",
+      "description": "Payment due date",
+      "extractionHint": "due date"
+    },
+    "vendorName": {
+      "type": "string",
+      "description": "Vendor or company name",
+      "extractionHint": "vendor"
+    },
+    "customerName": {
+      "type": "string",
+      "description": "Customer name",
+      "extractionHint": "customer"
+    },
+    "totalAmount": {
+      "type": "number",
+      "description": "Total invoice amount",
+      "extractionHint": "total"
+    },
+    "currency": {
+      "type": "string",
+      "description": "Currency code",
+      "extractionHint": "currency",
+      "default": "USD"
+    },
+    "items": {
+      "type": "array",
+      "description": "Line items",
+      "items": {
+        "type": "object",
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "unitPrice": {
+            "type": "number"
+          },
+          "amount": {
+            "type": "number"
+          }
+        }
+      }
+    }
+  },
+  "required": ["invoiceNumber", "totalAmount"]
+}
